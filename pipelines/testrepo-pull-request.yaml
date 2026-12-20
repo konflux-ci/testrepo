@@ -141,7 +141,7 @@ spec:
             - name: name
               value: init
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.3@sha256:e3f908cd8ba002db70bc1264f0591c9c946fefa78678e8600fbd9eb3aac322dd
+              value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.4@sha256:1037ff844838aacfde4095cee1d1c87ebe77509d921e29d655503dd31e8945e1
             - name: kind
               value: task
           resolver: bundles
@@ -162,7 +162,7 @@ spec:
             - name: name
               value: git-clone-oci-ta-min
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-git-clone-oci-ta-min:0.2.6@sha256:953ca2e294946f6e100550169000eb0893f6a025dc8778bdf837cbbea476a4f7
+              value: quay.io/konflux-ci/tekton-catalog/task-git-clone-oci-ta-min:0.2.7@sha256:305ac018995dc1572b2cad87258aed73812e2ae8938b1643229e1048cbcd5e18
             - name: kind
               value: task
           resolver: bundles
@@ -188,7 +188,7 @@ spec:
             - name: name
               value: prefetch-dependencies-oci-ta-min
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies-oci-ta-min:0.11.0@sha256:e2a857029641c89d990ff2dbfe4b9c01c23c0caa4e9ca99a6dedb27e08edf6c9
+              value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies-oci-ta-min:0.13.0@sha256:986fd1751797564d33b9994c4a3d414f08eeba40390d063e8631c33838f30f98
             - name: kind
               value: task
           resolver: bundles
@@ -246,7 +246,7 @@ spec:
             - name: name
               value: buildah-oci-ta-min
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-buildah-oci-ta-min:0.14.1@sha256:34adff1c6c28c7ebd8057cf1d6ed2fd16177175a6a04923b651f50d97fefeaa2
+              value: quay.io/konflux-ci/tekton-catalog/task-buildah-oci-ta-min:0.17.0@sha256:3ae95630201d8e5c53f930a5c2724faef365d772fe787d106c29300b60d00d97
             - name: kind
               value: task
           resolver: bundles
@@ -268,7 +268,7 @@ spec:
             - name: name
               value: build-image-index-min
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-build-image-index-min:0.4@sha256:49bde45dc45380893965971f1c5493610b4bcf02657d57d6bdd6cd0354b4eb12
+              value: quay.io/konflux-ci/tekton-catalog/task-build-image-index-min:0.4.1@sha256:c943214a336182c7f5b43603fbf81ece9bb3d09a43fa2c6579ea7ed06895efbe
             - name: kind
               value: task
           resolver: bundles
@@ -285,7 +285,7 @@ spec:
             - name: name
               value: deprecated-image-check
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-deprecated-image-check:0.5@sha256:81b7cad8d5fd0148b157d622f4064f57d38aa33c142275050c8a4727d1e2144c
+              value: quay.io/konflux-ci/tekton-catalog/task-deprecated-image-check:0.5.1@sha256:46742abe6011c2ad3e8a77d1282cd7f9423f978a2b474c0af1d27017303d43cb
             - name: kind
               value: task
           resolver: bundles
@@ -307,7 +307,7 @@ spec:
             - name: name
               value: clamav-scan-min
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-clamav-scan-min:0.3.4@sha256:c5f39a64fe5d4a5fd439c349979a6737f0f9870a9a843d70e021428f28b2ecf0
+              value: quay.io/konflux-ci/tekton-catalog/task-clamav-scan-min:0.3.7@sha256:6c1634a3dc429035e1b9478696be6162708019e05b327f1e5285460703197dbd
             - name: kind
               value: task
           resolver: bundles
@@ -333,7 +333,7 @@ spec:
             - name: name
               value: sast-shell-check-oci-ta-min
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-sast-shell-check-oci-ta-min:0.1.1@sha256:e48587ffa34224ab113ea62f1237cf3c5f80d97a7ac732ad354f417d17ef9099
+              value: quay.io/konflux-ci/tekton-catalog/task-sast-shell-check-oci-ta-min:0.1.3@sha256:490e43af6f7f2c5ad438c796abf4b639482149f9d7d5e883b66c13ab8b830296
             - name: kind
               value: task
           resolver: bundles
@@ -359,7 +359,7 @@ spec:
             - name: name
               value: sast-unicode-check-oci-ta-min
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-sast-unicode-check-oci-ta-min:0.4.1@sha256:f4c3381a2e86c7e2c46f3556ddf3a829086582c438ecfb78100e37e68395a8a3
+              value: quay.io/konflux-ci/tekton-catalog/task-sast-unicode-check-oci-ta-min:0.4.4@sha256:46938c78e0ec3a4f0dcae4e68b0f6c2ef7baa2bbeb6c1324ab2258c9f6c94f3a
             - name: kind
               value: task
           resolver: bundles
@@ -381,7 +381,7 @@ spec:
             - name: name
               value: rpms-signature-scan
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-rpms-signature-scan:0.2.2@sha256:a09426471bb6300723ccca8f212cd71621db60ce1acf22bc0eef4e3ba17034de
+              value: quay.io/konflux-ci/tekton-catalog/task-rpms-signature-scan:0.2.2@sha256:3979bf9b11b672a89b21b542ad50401596d36a544c466ca8fb261cc88b298cc7
             - name: kind
               value: task
           resolver: bundles
@@ -403,7 +403,7 @@ spec:
             - name: name
               value: tpa-scan
             - name: bundle
-              value: quay.io/konflux-ci/tekton-catalog/task-tpa-scan:0.1@sha256:9f75fae64eb9c334da6823c004d2339a826cabe191fdc1ad1eff64d9b2e53f38
+              value: quay.io/konflux-ci/tekton-catalog/task-tpa-scan:0.1@sha256:2dd40f25f0c94c19a7b4cf0b6d6a31aeaf6eaed5fc0382dddd4f36df26a35971
             - name: kind
               value: task
           resolver: bundles
